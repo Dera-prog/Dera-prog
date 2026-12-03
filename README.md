@@ -4,7 +4,7 @@
 
 I'm a Software AI Engineer and UI/UX Designer who builds what I design. I work from Figma through to shipping code — currently building design-led AI products with React, Next.js, TypeScript, Supabase, HTML/CSS and JavaScript.
 
-[LinkedIn](https://www.linkedin.com/in/derazobauzoma/) · [Instagram](https://www.instagram.com/chidera__uzoma/) · [GitHub](https://github.com/Dera-prog) · [Apex Finance case study](https://apex-finance-case-study.vercel.app)
+[LinkedIn](https://www.linkedin.com/in/derazobauzoma/) · [Instagram](https://www.instagram.com/chidera__uzoma/) · [GitHub](https://github.com/Dera-prog) · [Thrift Savings case study](https://apex-finance-case-study.vercel.app)
 
 ---
 
@@ -16,8 +16,8 @@ I'm a Software AI Engineer and UI/UX Designer who builds what I design. I work f
 
 ### Selected work
 
-**Apex Finance** — a full fintech suite built from the PRD and Figma: case study site, marketing website, desktop app and mobile PWA.
-[Case study](https://apex-finance-case-study.vercel.app) · [Website](https://apex-finance-website.vercel.app)
+**Thrift Savings** — a full fintech suite built from the PRD and Figma: case study site, marketing website, desktop app and mobile PWA.
+[Case study](https://apex-finance-case-study.vercel.app) · [Website](https://apex-finance-website.vercel.app) · [Code](https://github.com/Dera-prog/thrift-savings-suite)
 
 **NeuroBloom LearningSphere** — inclusive learning platform for Nigerian secondary schools, with tutor profiles and Paystack payments. React, Supabase, Paystack.
 [Live](https://neurobloom-learningsphere.vercel.app) · [Code](https://github.com/Dera-prog/neurobloom-learningsphere)
